@@ -5,7 +5,7 @@ import java.util.Scanner;
 /**
  * Solicita y muestra los datos personales de un estudiante.
  *
- * @author [Tu Nombre Completo]
+ * @author [ADRIAN STALIN APOLO OROSCO]
  */
 public class Ejercicio1 {
     public static void main(String[] args) {

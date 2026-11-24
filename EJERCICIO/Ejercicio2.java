@@ -1,5 +1,5 @@
 /**
- * @author [Tu Nombre Completo]
+ * @author [ADRIAN STALIN APOLO OROSCO]
  */
 import java.util.Scanner;
 
