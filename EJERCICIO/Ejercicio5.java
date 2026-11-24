@@ -1,5 +1,5 @@
 /**
- * @author [ADRIAN STALIN APOLO OROSCO]
+ * @author ADRIAN STALIN APOLO OROSCO
  */
 import java.util.Scanner;
 
