@@ -1,4 +1,4 @@
-package EJERCICIO;
+
 
 import java.util.Scanner;
 
